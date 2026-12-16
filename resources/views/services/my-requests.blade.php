@@ -70,15 +70,10 @@
                                         {{ ucfirst($serviceRequest->estado_pago) }}
                                     </td>
                                     <td>
-                                        @if (
-                                            $serviceRequest->estado === 'pendiente' &&
-                                            $serviceRequest->estado_pago !== 'aprobado'
-                                        )
-                                            <form
+                                        @if ($serviceRequest->estado === 'pendiente' && $serviceRequest->estado_pago === 'pendiente' && empty($serviceRequest->mp_order_id) && empty($serviceRequest->mp_payment_id))                                            <form
                                                 action="{{ route('services.requests.cancel', $serviceRequest) }}"
                                                 method="POST"
-                                                onsubmit="return confirm('¿Estás seguro de que querés cancelar esta contratación?');"
-                                            >
+                                                onsubmit="return confirm('¿Estás seguro de que querés cancelar esta contratación?');">
                                                 @csrf
                                                 @method('PATCH')
 
