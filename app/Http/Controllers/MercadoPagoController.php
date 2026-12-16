@@ -25,6 +25,12 @@ class MercadoPagoController extends Controller
             403
         );
 
+        if ($serviceRequest->estado === 'cancelado') {
+            return redirect()
+                ->route('services.requests.index')
+                ->with('error', 'Esta contratación fue cancelada y no puede pagarse.');
+        }
+
         if ($serviceRequest->estado_pago === 'aprobado') {
             return redirect()
                 ->route('home')
