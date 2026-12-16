@@ -1,0 +1,9 @@
+Carrera: Diseño y Desarrollo Web
+Materia: Portales y Comercio Electrónico
+Cuatrimestre: 4
+Año: 2026
+Turno: Noche
+Comisión: 4AV
+Apellido y nombre: Ortiz, Alan - Gregorutti, Máximo
+Docente: Santiago Gallino
+Carácter de entrega: Final
